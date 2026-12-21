@@ -1,0 +1,188 @@
+{
+  "config": {
+    "label_mode": "mixed",
+    "test_size": 0.2,
+    "alpha_opt": 0.15,
+    "use_stopwords": true,
+    "use_stemming": false,
+    "active_scenario": "smote",
+    "vocab_size": 3572,
+    "trained_at": "2026-12-21 18:02:28"
+  },
+  "dataset": {
+    "label_mode": "mixed",
+    "total_used": 2791,
+    "toxic_count": 187,
+    "non_toxic_count": 2604,
+    "manual_used": 25,
+    "fallback_used": 2766
+  },
+  "scenarios": {
+    "standard": {
+      "confusion_matrix": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 37,
+        "tn": 522,
+        "total_test": 559
+      },
+      "accuracy": 0.9338,
+      "precision_toxic": 0.0,
+      "recall_toxic": 0.0,
+      "f1_toxic": 0.0,
+      "precision_non_toxic": 0.9338,
+      "recall_non_toxic": 1.0,
+      "f1_non_toxic": 0.9658,
+      "macro_f1": 0.4829,
+      "title": "MNB Standar (alpha=1,0, Tanpa SMOTE)",
+      "alpha": 1.0,
+      "train_samples": 2232
+    },
+    "smote": {
+      "confusion_matrix": {
+        "tp": 20,
+        "fp": 74,
+        "fn": 17,
+        "tn": 448,
+        "total_test": 559
+      },
+      "accuracy": 0.8372,
+      "precision_toxic": 0.2128,
+      "recall_toxic": 0.5405,
+      "f1_toxic": 0.3053,
+      "precision_non_toxic": 0.9634,
+      "recall_non_toxic": 0.8582,
+      "f1_non_toxic": 0.9078,
+      "macro_f1": 0.6066,
+      "title": "MNB + TF-IDF & SMOTE (alpha=0.15)",
+      "alpha": 0.15,
+      "train_samples": 4164
+    }
+  },
+  "top_features": {
+    "top_toxic": [
+      {
+        "feature": "bodoh",
+        "log_odds": 6.546,
+        "doc_freq": 19
+      },
+      {
+        "feature": "tolol",
+        "log_odds": 6.228,
+        "doc_freq": 12
+      },
+      {
+        "feature": "goblok",
+        "log_odds": 6.015,
+        "doc_freq": 10
+      },
+      {
+        "feature": "babi",
+        "log_odds": 5.845,
+        "doc_freq": 10
+      },
+      {
+        "feature": "iblis",
+        "log_odds": 5.726,
+        "doc_freq": 8
+      },
+      {
+        "feature": "biadab",
+        "log_odds": 5.684,
+        "doc_freq": 7
+      },
+      {
+        "feature": "kontol",
+        "log_odds": 5.385,
+        "doc_freq": 4
+      },
+      {
+        "feature": "tai",
+        "log_odds": 5.278,
+        "doc_freq": 6
+      },
+      {
+        "feature": "kntl",
+        "log_odds": 5.099,
+        "doc_freq": 3
+      },
+      {
+        "feature": "berbiji",
+        "log_odds": 5.084,
+        "doc_freq": 3
+      },
+      {
+        "feature": "sampah",
+        "log_odds": 4.948,
+        "doc_freq": 5
+      },
+      {
+        "feature": "setan",
+        "log_odds": 4.751,
+        "doc_freq": 4
+      }
+    ],
+    "top_non_toxic": [
+      {
+        "feature": "semangat",
+        "log_odds": 4.573,
+        "doc_freq": 43
+      },
+      {
+        "feature": "sehat bang",
+        "log_odds": 4.344,
+        "doc_freq": 37
+      },
+      {
+        "feature": "mas",
+        "log_odds": 4.302,
+        "doc_freq": 32
+      },
+      {
+        "feature": "keren",
+        "log_odds": 4.295,
+        "doc_freq": 27
+      },
+      {
+        "feature": "cepat",
+        "log_odds": 4.254,
+        "doc_freq": 41
+      },
+      {
+        "feature": "fer",
+        "log_odds": 4.203,
+        "doc_freq": 33
+      },
+      {
+        "feature": "nyawit",
+        "log_odds": 4.186,
+        "doc_freq": 19
+      },
+      {
+        "feature": "tinggal",
+        "log_odds": 4.156,
+        "doc_freq": 40
+      },
+      {
+        "feature": "habis",
+        "log_odds": 3.98,
+        "doc_freq": 28
+      },
+      {
+        "feature": "paru",
+        "log_odds": 3.961,
+        "doc_freq": 22
+      },
+      {
+        "feature": "pontianak",
+        "log_odds": 3.886,
+        "doc_freq": 20
+      },
+      {
+        "feature": "belum",
+        "log_odds": 3.878,
+        "doc_freq": 32
+      }
+    ]
+  }
+}
